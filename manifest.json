@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2026-12-05.1",
-  "generatedAt": "2026-12-04T01:36:04",
+  "version": "2026-12-05.2",
+  "generatedAt": "2026-12-04T01:38:45",
   "files": {
     "car_slip_data.js": {
       "sha256": "c07890b01bf6d0349e3ea74810fad7d67cd4bbdbf5600f5816a7012491501d9f",
@@ -14,11 +14,7 @@
     "cars_index.json": {
       "sha256": "fb8c04c9d8f4dae82583641bee4bff54d06d73dc6e2baa88daa40bdaf2cd9d80",
       "size": 17412
-    },
-    "maps_lib.js": {
-      "sha256": "f0bfa37643e2a611468a311cbfe29a33d25008845871252c4eeb87d63b7c26d0",
-      "size": 3024015
     }
   },
-  "fileBase": "https://cdn.jsdelivr.net/gh/ARK-Prisoner/peak-racing-desktop-data@main/2026-12-05.1/"
+  "fileBase": "https://cdn.jsdelivr.net/gh/ARK-Prisoner/peak-racing-desktop-data@main/2026-12-05.2/"
 }
